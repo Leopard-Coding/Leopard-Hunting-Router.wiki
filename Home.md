@@ -1,0 +1,2 @@
+# About Leopard Hunting Router
+The Leopard Hunting Router makes it possible to use urls like http://localhost/page=home instead of http://localhost/index.php?page=home. Additionally you can check the parameters with any regular expression you want or check if they are an integer, boolean, alpha or alphanumeric string.
