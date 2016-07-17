@@ -3,4 +3,4 @@
 2. Start routing:
 `HuntingRouter::startRouting()`
 3. Admire your $_GET-array:
-_http://localhost/page=home_ => `$_GET['page'] = 'home';`
+_http://localhost/page=home_
